@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Satoshi;
+  src: url(../fonts/Satoshi-Bold.otf);
+  font-weight: 700;
+}
+@font-face {
+  font-family: Satoshi;
+  src: url(../fonts/Satoshi-Regular.otf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: Satoshi;
+  src: url(../fonts/Satoshi-Medium.otf);
+  font-weight: 500;
+}
+
+:root {
+  /* colors */
+  --DarkColor: #000000;
+  --StarColor: #ffc633;
+
+  /* fonts */
+  --FontFamily: Satoshi;
+  --FontWeightBold: 700;
+  --FontWeightRegular: 400;
+  --FontWeightMedium: 500;
+}
+
+section {
+  margin-top: 72px;
+
+  h2 {
+    font-family: var(--FontFamily);
+    font-weight: var(--FontWeightBold);
+    font-size: 48px;
+    line-height: 100%;
+    text-align: center;
+  }
+}
+
+.newArrivals-cards {
+  margin-top: 55px;
+
+  .card {
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 16px;
+    img {
+      width: 295px;
+    }
+  }
+  .card-body {
+
+    p {
+      font-family: var(--FontFamily);
+      font-weight: var(--FontWeightBold);
+      color: var(--DarkColor);
+      font-size: 20px;
+      line-height: 100%;
+    }
+
+    .star {
+      gap: 13px;
+      img {
+        width: 104px;
+        height: 19px;
+      }
+      p {
+        font-family: var(--FontFamily);
+        font-weight: var(--FontWeightRegular);
+
+        font-size: 14px;
+
+        line-height: 100%;
+      }
+    }
+
+    .price {
+      gap: 10px;
+      align-items: center;
+
+      span {
+        font-family: var(--FontFamily);
+        font-weight: var(--FontWeightBold);
+        padding-bottom: 14px;
+        font-size: 24px;
+        line-height: 100%;
+        vertical-align: middle;
+        text-decoration: line-through;
+        color: #00000066;
+      }
+
+
+      button {
+        width: 58px;
+        height: 28px;
+        border: none;
+        border-radius: 62px;
+        margin-bottom: 14px;
+        font-family: var(--FontFamily);
+        font-weight: var(--FontWeightMedium);
+        color: #ff3333;
+        font-size: 12px;
+        background-color: #ff33331a;
+
+        line-height: 100%;
+      }
+    }
+  }
+}
